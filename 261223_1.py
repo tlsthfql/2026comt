@@ -1,5 +1,3 @@
-a = int(input("첫번째 자리:"))
-b = int(input("두번째 자리:"))
-c = int(input("세번째 자리:"))
-decimal = int((a * 2**2) + (b * 2) + (c * 2**0))
+binary = input("2진수 입력:")
+decimal = int(binary[0]) * 2**2 + int(binary[1]) * 2 + int(binary[2]) * 2**0
 print(decimal)
